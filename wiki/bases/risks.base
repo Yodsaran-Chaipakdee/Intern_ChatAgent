@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'file.inFolder("wiki/risks")'
+    - 'status != "closed"'
+properties:
+  status:
+    displayName: Status
+  severity:
+    displayName: Severity
+  owner:
+    displayName: Owner
+  workstream:
+    displayName: Workstream
+  evidence:
+    displayName: Evidence
+views:
+  - type: table
+    name: Risks
+    order:
+      - file.name
+      - status
+      - severity
+      - owner
+      - workstream
+      - evidence

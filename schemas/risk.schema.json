@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Risk",
+  "type": "object",
+  "required": ["id", "risk", "severity", "evidence"],
+  "properties": {
+    "id": {"type": "string"},
+    "risk": {"type": "string"},
+    "severity": {"enum": ["low", "medium", "high", "critical", "unclear"]},
+    "why_it_matters": {"type": "string"},
+    "next_step": {"type": "string"},
+    "workstream": {"type": "string"},
+    "evidence": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Normalized LINE Message",
+  "type": "object",
+  "required": ["source_id", "message_id", "timestamp", "date", "sender_name", "message_type", "text", "raw_source_path", "raw_line_start", "raw_line_end"],
+  "properties": {
+    "source_id": {"type": "string"},
+    "message_id": {"type": "string"},
+    "timestamp": {"type": "string"},
+    "date": {"type": "string"},
+    "time": {"type": "string"},
+    "sender_id": {"type": "string"},
+    "sender_name": {"type": "string"},
+    "message_type": {"enum": ["text", "file", "photo", "video", "sticker", "system", "unknown"]},
+    "text": {"type": "string"},
+    "raw_source_path": {"type": "string"},
+    "raw_line_start": {"type": "integer", "minimum": 1},
+    "raw_line_end": {"type": "integer", "minimum": 1},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "sensitive_flags": {"type": "array", "items": {"type": "string"}}
+  }
+}

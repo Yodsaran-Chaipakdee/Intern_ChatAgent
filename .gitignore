@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+
+# Keep real raw logs local unless the repo is private and approved.
+raw/line-exports/*.txt
+raw/line-logs/*.csv
+raw/documents/*
+!raw/line-exports/sample-line-export.txt
+!raw/line-logs/.gitkeep
+!raw/documents/.gitkeep
+
+data/*.jsonl
+data/*.json
+reports/*.md
+Overview/*.md
+wiki/**/*.md

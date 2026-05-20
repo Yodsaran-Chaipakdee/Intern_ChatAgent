@@ -1,0 +1,28 @@
+filters:
+  and:
+    - 'file.inFolder("wiki/action-items")'
+    - 'status != "done"'
+properties:
+  status:
+    displayName: Status
+  priority:
+    displayName: Priority
+  owner:
+    displayName: Owner
+  due:
+    displayName: Due
+  workstream:
+    displayName: Workstream
+  evidence:
+    displayName: Evidence
+views:
+  - type: table
+    name: Open Actions
+    order:
+      - file.name
+      - status
+      - priority
+      - owner
+      - due
+      - workstream
+      - evidence

@@ -1,0 +1,21 @@
+filters:
+  and:
+    - 'file.inFolder("wiki/decisions")'
+properties:
+  status:
+    displayName: Status
+  owner:
+    displayName: Owner
+  workstream:
+    displayName: Workstream
+  evidence:
+    displayName: Evidence
+views:
+  - type: table
+    name: Decisions
+    order:
+      - file.name
+      - status
+      - owner
+      - workstream
+      - evidence

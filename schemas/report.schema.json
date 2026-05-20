@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generated Report Metadata",
+  "type": "object",
+  "required": ["report_id", "report_type", "generated_at", "source_message_count"],
+  "properties": {
+    "report_id": {"type": "string"},
+    "report_type": {"enum": ["daily", "weekly", "monthly", "cross_group", "initial_brief", "open_actions"]},
+    "generated_at": {"type": "string"},
+    "source_message_count": {"type": "integer"},
+    "source_date_start": {"type": "string"},
+    "source_date_end": {"type": "string"}
+  }
+}

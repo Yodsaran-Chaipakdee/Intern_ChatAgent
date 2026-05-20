@@ -1,0 +1,11 @@
+[LINE] Chat history in Synthetic Digital Twin Project
+Saved on: 16/05/2026, 17:00
+
+Wed, 15/05/2026
+09:00	Tony	สวัสดีครับ วันนี้ขอติดตามเรื่องกล้อง CCTV บางพลี ว่า config RTSP และ firewall เสร็จหรือยังครับ
+09:05	Engineer A	บางพลีต้องเข้าไป config firewall เพิ่ม ส่วนสมุทรสาคร forward port ไว้แล้วครับ
+09:10	PM	รบกวนทำ tracker ราย site ว่าภาพกล้องขึ้นระบบแล้วหรือยัง
+13:30	Engineer B	IoT บางจุด offline เพราะ battery เสื่อม ต้องมี monitoring account ก่อนเข้าซ่อม ไม่งั้นตรวจสอบค่าไม่ได้
+14:00	BIM Lead	ทีม BIM ใช้ Revit 2024 เป็นมาตรฐาน และกรณีลาดกระบังให้ยึดรูปภาพเป็นหลัก
+16:00	Dev Lead	BOD/COD ไม่ขึ้น อาจเป็นปัญหา frontend ดึงข้อมูลช้า ไม่ใช่ hardware
+18:30	VR Vendor	ส่ง prototype VR Command Center เป็นไฟล์ EXE ให้ทดสอบแล้วครับ

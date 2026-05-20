@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Decision",
+  "type": "object",
+  "required": ["id", "decision", "date", "evidence"],
+  "properties": {
+    "id": {"type": "string"},
+    "date": {"type": "string"},
+    "decision": {"type": "string"},
+    "who_agreed": {"type": "string"},
+    "impact": {"type": "string"},
+    "workstream": {"type": "string"},
+    "evidence": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Action Item",
+  "type": "object",
+  "required": ["id", "status", "task", "evidence"],
+  "properties": {
+    "id": {"type": "string"},
+    "status": {"enum": ["open", "in_progress", "blocked", "done", "unclear"]},
+    "owner": {"type": "string"},
+    "task": {"type": "string"},
+    "due_date": {"type": "string"},
+    "workstream": {"type": "string"},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": "string"}
+  }
+}

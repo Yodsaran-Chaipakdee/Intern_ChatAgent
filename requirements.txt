@@ -1,0 +1,4 @@
+# No external dependencies required for MVP scripts.
+# Optional for later validation:
+# jsonschema>=4.0.0
+# pytest>=8.0.0
